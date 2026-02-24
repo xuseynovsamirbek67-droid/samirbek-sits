@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>OsonMatematika</title>
+  <meta charset="UTF-8">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #4e73df, #1cc88a);
+      text-align: center;
+      color: white;
+    }
+
+    header {
+      padding: 30px;
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: white;
+      color: black;
+      width: 320px;
+      margin: 15px;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    h3 {
+      color: #4e73df;
+      margin-bottom: 10px;
+    }
+
+    input {
+      padding: 8px;
+      margin: 5px;
+      width: 100px;
+    }
+
+    button {
+      background: #1cc88a;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #17a673;
+    }
+
+    #result {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      font-size: 14px;
+      background: rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  📚 OsonMatematika
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h3>📐 Foiz Kalkulyator</h3>
+    <p>Son va foiz kiriting:</p>
+
+    <input type="number" id="number" placeholder="Son">
+    <input type="number" id="percent" placeholder="Foiz">
+
+    <br>
+    <button onclick="calculate()">Hisobla</button>
+
+    <div id="result"></div>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 OsonMatematika | Samirbek
+</footer>
+
+<script>
+function calculate() {
+  var number = document.getElementById("number").value;
+  var percent = document.getElementById("percent").value;
+  var result = (number * percent) / 100;
+  document.getElementById("result").innerHTML =
+    "Natija: " + result;
+}
+</script>
+
+</body>
+</html>
